@@ -28,7 +28,7 @@ export default function Footer() {
             <img src="/logo.png" alt="Viberr Logo" className="w-18 h-7 mr-2" />
           </span>
         </div>
-        <p className="text-gray-600 text-sm mb-4 max-w-xs">
+        <p className="text-gray-600 text-sm mb-4 max-w-xs font-normal">
           Viberr is a content-powered economy where viewers earn, creators grow, and promoters engage authentically. No bots, no fluff — just real rewards for real people.
         </p>
         <div className="flex gap-4 justify-start mb-6 md:mb-0">
@@ -45,7 +45,7 @@ export default function Footer() {
           <div className="font-semibold mb-3 text-left">Company</div>
           <ul className="space-y-2 text-gray-700 text-sm">
             {companyLinks.map((l, i) => (
-              <li key={i}><a href="#" className="hover:text-[#7c3aed]">{l}</a></li>
+              <li key={i}><a href="#" className="hover:text-[#7c3aed] font-normal">{l}</a></li>
             ))}
           </ul>
         </div>
@@ -53,7 +53,7 @@ export default function Footer() {
           <div className="font-semibold mb-3 text-left">Help</div>
           <ul className="space-y-2 text-gray-700 text-sm">
             {helpLinks.map((l, i) => (
-              <li key={i}><a href="#" className="hover:text-[#7c3aed]">{l}</a></li>
+              <li key={i}><a href="#" className="hover:text-[#7c3aed] font-normal">{l}</a></li>
             ))}
           </ul>
         </div>

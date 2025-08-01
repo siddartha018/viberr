@@ -83,8 +83,8 @@ export default function JoinViberrSection() {
       </div>
       {/* Right: Form */}
       <div className="flex-1 flex flex-col justify-center p-8 md:p-12 bg-white rounded-3xl md:rounded-l-none min-w-[320px]">
-        <h2 className="text-2xl md:text-3xl font-extrabold text-black mb-2">Join Viberr</h2>
-        <p className="text-gray-600 mb-6 text-sm md:text-base">
+        <h2 className="text-2xl md:text-3xl font-bold text-black mb-2">Join Viberr</h2>
+        <p className="text-gray-600 mb-6 text-sm md:text-base font-normal">
           Turn your scrolls into earning! watch reels, earn rewards, and support creator you love–all in one App
         </p>
         {/* Tabs */}
@@ -148,7 +148,7 @@ export default function JoinViberrSection() {
           </div>
           <button
             type="submit"
-            className="mt-4 bg-[#7c3aed] text-white font-bold py-2 rounded-lg shadow hover:bg-[#5b21b6] transition disabled:opacity-60"
+            className="mt-4 bg-[#7c3aed] text-white font-semibold py-2 rounded-lg shadow hover:bg-[#5b21b6] transition disabled:opacity-60"
             disabled={loading}
           >
             {loading ? "Submitting..." : "Join"}

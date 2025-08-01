@@ -24,7 +24,7 @@ export default function Hero() {
         {/* Logo */}
         <div className="flex items-center gap-2">
           <span className="text-2xl font-bold text-[#7c3aed] flex items-center">
-            <img src="/logo.png" alt="Viberr Logo" className="w-20 h-10 mr-2" />
+            <img src="/logo.png" alt="Viberr Logo" className="w-30 h-10 mr-2" />
           </span>
         </div>
         {/* Desktop Nav */}
@@ -74,7 +74,7 @@ export default function Hero() {
       ))}
       {/* Hero Content */}
       <div className={`relative z-10 flex flex-1 flex-col items-center justify-center text-center px-4${menuOpen ? ' pointer-events-none select-none' : ''}`} style={menuOpen ? { position: 'absolute', width: '100%', height: '100%' } : {}}>
-        <h1 className="text-3xl md:text-5xl lg:text-6xl font-extrabold text-black leading-tight mb-4 flex flex-col gap-2" style={{ fontFamily: 'Inter, sans-serif', fontWeight: 400 }}>
+        <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-black leading-tight mb-4 flex flex-col gap-2">
           <span>
             <span role="img" aria-label="wave" className="inline-block align-middle mr-2">👏</span>
             Get Paid to Like.
@@ -82,7 +82,7 @@ export default function Hero() {
           <span>Promote with Real Reach.</span>
           <span>Create & Earn.</span>
         </h1>
-        <p className="text-gray-700 max-w-xl mx-auto mb-8 text-base md:text-lg">
+        <p className="text-gray-700 max-w-xl mx-auto mb-8 text-base md:text-lg font-normal">
           Join Viberr - Where real engagement meets real rewards. No bots, no fake likes, just authentic connections that pay.
         </p>
         <a

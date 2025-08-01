@@ -48,7 +48,7 @@ export default function FeaturesSection() {
             {features.map((feature, i) => (
               <div key={i} className={`flex items-start gap-3 rounded-xl p-3 ${feature.bg}`} style={{ minHeight: '48px' }}>
                 <span className="text-lg flex-shrink-0 mt-0.5">{feature.icon}</span>
-                <span className="text-xs font-medium text-gray-800 leading-snug">{feature.title}</span>
+                <span className="text-xs font-normal text-gray-800 leading-snug">{feature.title}</span>
               </div>
             ))}
           </div>
@@ -56,13 +56,15 @@ export default function FeaturesSection() {
       </div>
       {/* Desktop layout (unchanged) */}
       <div className="hidden md:block w-full">
-        <div className="mb-4">
-          <span className="px-4 py-1 rounded-full bg-gray-100 text-gray-600 text-sm font-semibold">Key Features</span>
+        <div className="mb-4 flex justify-center">
+          <span className="px-4 py-1 rounded-full bg-gray-100 text-gray-600 text-sm font-semibold text-center">Key Features</span>
         </div>
-        <h2 className="text-3xl md:text-4xl font-extrabold text-black text-center mb-3">Power Up your Content with Viberr</h2>
-        <p className="text-gray-600 text-center max-w-2xl mb-12">
-          Viberr offers features built for real growth and real rewards. From verified views to instant payouts — everything just works.
-        </p>
+        <div className="flex flex-col items-center justify-center text-center">
+          <h2 className="text-3xl md:text-4xl font-bold text-black mb-3">Power Up your Content with Viberr</h2>
+          <p className="text-gray-600 max-w-2xl mb-12 font-normal">
+            Viberr offers features built for real growth and real rewards. From verified views to instant payouts — everything just works.
+          </p>
+        </div>
         <div className="relative flex items-center justify-center w-full max-w-5xl mx-auto min-h-[420px] md:min-h-[500px]">
           {/* Feature cards */}
           {["📈","💸","📊","🤖","👏","🛠️"].map((icon, i) => (
@@ -79,7 +81,7 @@ export default function FeaturesSection() {
               style={{ zIndex: 2 }}
             >
               <span className="text-xl md:text-2xl flex-shrink-0">{icon}</span>
-              <span className="text-xs md:text-sm font-medium text-gray-800 leading-snug">{features[i].title}</span>
+              <span className="text-xs md:text-sm font-normal text-gray-800 leading-snug">{features[i].title}</span>
             </div>
           ))}
           {/* Center image */}

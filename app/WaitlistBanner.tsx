@@ -10,7 +10,7 @@ export default function WaitlistBanner() {
     >
       <div className="flex flex-col md:flex-row items-center gap-2 md:gap-3">
         <span className="text-3xl">👋</span>
-        <span className="text-xl md:text-3xl font-extrabold text-black">Ready to be a part of Viberr ?</span>
+        <span className="text-xl md:text-3xl font-bold text-black">Ready to be a part of Viberr ?</span>
       </div>
       <a
         href="#waitlist"

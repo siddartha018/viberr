@@ -12,16 +12,18 @@ import Footer from "./Footer";
 
 export default function Page() {
   return (
-    <div className="mx-auto max-w-7xl">
+    <div>
       <Hero />
-      <AboutSection />
-      <StatsSection />
-      <FeaturesSection />
-      <HowItWorksSection />
-      <TestimonialsSection />
-      <JoinViberrSection />
-      <FAQSection />
-      <MissionSection />
+      <div className="mx-auto max-w-7xl">
+        <AboutSection />
+        <StatsSection />
+        <FeaturesSection />
+        <HowItWorksSection />
+        <TestimonialsSection />
+        <JoinViberrSection />
+        <FAQSection />
+        <MissionSection />
+      </div>
       <WaitlistBanner />
       <Footer />
     </div>

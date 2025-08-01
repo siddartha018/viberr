@@ -2,44 +2,44 @@ import React from "react";
 
 const testimonials = [
   {
-    avatar: "/review1.png",
-    imageBg: "bg-[#d6d3f8]",
-    reviewBg: "bg-[#f8d3d3]",
-    text: "No stress, no targets — I just enjoy content, like what I love, and earn. Viberr changed how I use social apps.",
-    name: "Ravi K.",
-    stars: 5,
-  },
-  {
-    avatar: "/review2.png",
-    imageBg: "bg-[#d6d3f8]",
-    reviewBg: "bg-[#ffffff]",
+    name: "Sarah Chen",
     text: "Finally, a platform where small brands can grow without wasting money. Viberr gives transparent and organic reach.",
-    name: "Ayesha N.",
+    avatar: "/review1.png",
     stars: 5,
+    imageBg: "bg-[#f8e3e3]",
+    reviewBg: "bg-white",
   },
   {
-    avatar: "/review3.png",
-    imageBg: "bg-[#f8d3e6]",
-    reviewBg: "bg-[#ffffff]",
-    text: "Viberr gives me what other platforms never did — visibility, support, and real earnings.",
-    name: "Rahul D.",
-    stars: 5,
-  },
-  {
+    name: "Mike Rodriguez",
+    text: "As a creator, I&apos;ve never felt more supported. The community is real, and the rewards are even better.",
     avatar: "/review2.png",
-    imageBg: "bg-[#d3e6f8]",
-    reviewBg: "bg-[#ffffff]",
-    text: "The idea of earning for real content? Viberr is the only app that makes it real for creators like me!",
-    name: "Natasha S.",
     stars: 5,
+    imageBg: "bg-[#e3f1fa]",
+    reviewBg: "bg-white",
+  },
+  {
+    name: "Emma Thompson",
+    text: "I love earning while watching content I actually enjoy. No more mindless scrolling - every view counts.",
+    avatar: "/review3.png",
+    stars: 5,
+    imageBg: "bg-[#fff3d9]",
+    reviewBg: "bg-white",
+  },
+  {
+    name: "David Kim",
+    text: "The transparency is incredible. I can see exactly where my promotion budget goes and the real results.",
+    avatar: "/review4.png",
+    stars: 5,
+    imageBg: "bg-[#f8e3e3]",
+    reviewBg: "bg-white",
   },
 ];
 
 function Stars({ count }: { count: number }) {
   return (
-    <div className="flex gap-0.5 mb-2">
-      {Array.from({ length: count }).map((_, i) => (
-        <span key={i} className="text-yellow-400 text-sm">★</span>
+    <div className="flex gap-0.5 mb-1">
+      {[...Array(count)].map((_, i) => (
+        <span key={i} className="text-yellow-400 text-xs">★</span>
       ))}
     </div>
   );
@@ -62,54 +62,16 @@ function TestimonialCard({ testimonial, index }: { testimonial: typeof testimoni
           <div className="h-3" />
           <div className={`rounded-b-2xl ${testimonial.reviewBg} h-28 flex flex-col justify-center px-4 py-2 shadow-md`}> 
             <Stars count={testimonial.stars} />
-            <div
-              className="text-xs text-gray-800 mb-2 font-medium"
-              style={{
-                fontFamily: "'Poppins', sans-serif",
-                fontWeight: 400,
-                fontSize: "14.05px",
-                lineHeight: "20.7px",
-                letterSpacing: "0%",
-              }}
-            >
-              {testimonial.text}
-            </div>
-            <div
-              className="text-xs text-gray-700 text-right"
-              style={{
-                fontFamily: "'Poppins', sans-serif",
-                fontWeight: 600,
-              }}
-            >
-              {testimonial.name}
-            </div>
+            <div className="text-xs text-gray-800 mb-2 font-normal">{testimonial.text}</div>
+            <div className="text-xs font-semibold text-gray-700 text-right">{testimonial.name}</div>
           </div>
         </>
       ) : (
         <>
           <div className={`rounded-t-2xl ${testimonial.reviewBg} h-28 flex flex-col justify-center px-4 py-2 shadow-md`}> 
             <Stars count={testimonial.stars} />
-            <div
-              className="text-xs text-gray-800 mb-2"
-              style={{
-                fontFamily: "'Poppins', sans-serif",
-                fontWeight: 400,
-                fontSize: "14.05px",
-                lineHeight: "20.7px",
-                letterSpacing: "0%",
-              }}
-            >
-              {testimonial.text}
-            </div>
-            <div
-              className="text-xs text-gray-700 text-right"
-              style={{
-                fontFamily: "'Poppins', sans-serif",
-                fontWeight: 600,
-              }}
-            >
-              {testimonial.name}
-            </div>
+            <div className="text-xs text-gray-800 mb-2 font-normal">{testimonial.text}</div>
+            <div className="text-xs font-semibold text-gray-700 text-right">{testimonial.name}</div>
           </div>
           <div className="h-3" />
           <div className={`flex items-end justify-center rounded-b-2xl ${testimonial.imageBg} h-56 p-0`} style={{ position: 'relative' }}>
@@ -128,14 +90,13 @@ function TestimonialCard({ testimonial, index }: { testimonial: typeof testimoni
 
 export default function TestimonialsSection() {
   return (
-    <section className="py-8 px-2 flex flex-col items-center max-w-6xl mx-auto">
-      <div className="mb-3">
-        <span className="px-4 py-1 rounded-full bg-gray-100 text-gray-600 text-sm font-semibold">Reviews</span>
+    <section className="py-16 px-4 flex flex-col items-center justify-center max-w-6xl mx-auto">
+      <div className="text-center mb-12">
+        <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">What Our Users Say</h2>
+        <p className="text-gray-600 max-w-2xl mx-auto font-normal">
+          Whether you&apos;re watching, promoting, or creating — Viberr gives you the tools to grow, earn, and connect. Here&apos;s what our users have to say.
+        </p>
       </div>
-      <h2 className="text-2xl md:text-3xl font-extrabold text-black text-center mb-2">Real Stories from Real Viberr Users</h2>
-      <p className="text-gray-600 text-center max-w-2xl mb-8 text-sm md:text-base">
-        Whether you&apos;re watching, promoting, or creating — Viberr gives you the tools to grow, earn, and connect. Here&apos;s what our users have to say.
-      </p>
       <div className="w-full overflow-x-hidden" style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}>
         <div
           className="flex gap-4 animate-marquee hover:[animation-play-state:paused] hide-scrollbar"
