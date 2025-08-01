@@ -22,7 +22,7 @@ export default function Page() {
         <TestimonialsSection />
         <JoinViberrSection />
         <FAQSection />
-        <MissionSection />
+        {/* <MissionSection /> */}
       </div>
       <WaitlistBanner />
       <Footer />
