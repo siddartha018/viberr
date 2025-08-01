@@ -13,7 +13,7 @@ export default function WaitlistBanner() {
         <span className="text-xl md:text-3xl font-bold text-black">Ready to be a part of Viberr ?</span>
       </div>
       <a
-        href="#waitlist"
+        href="#joinviberr"
         className="bg-[#6c2eb7] hover:bg-[#4b1c7a] text-white font-semibold px-6 md:px-8 py-2 md:py-3 rounded-full text-base shadow transition mt-2 md:mt-0"
       >
         Join the Waitlist

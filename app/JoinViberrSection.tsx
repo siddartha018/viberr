@@ -71,7 +71,7 @@ export default function JoinViberrSection() {
   }
 
   return (
-    <section className="flex flex-col md:flex-row items-stretch justify-center max-w-5xl mx-auto my-12 rounded-3xl shadow-lg bg-white overflow-hidden">
+    <section id="joinviberr" className="flex flex-col md:flex-row items-stretch justify-center max-w-5xl mx-auto my-12 rounded-3xl shadow-lg bg-white overflow-hidden">
       {/* Left: Only show formbg.png */}
       <div className="flex-1 flex items-center justify-center bg-gradient-to-br from-[#7c3aed] to-[#a78bfa] p-0 md:p-0 rounded-3xl md:rounded-r-none relative min-w-[320px]">
         <img

@@ -36,7 +36,7 @@ export default function Hero() {
         </ul>
         {/* Desktop Join Button */}
         <a
-          href="#join"
+          href="#joinviberr"
           className="hidden md:inline-block text-white px-6 py-2 rounded-full font-semibold shadow transition"
           style={{ backgroundColor: "#5F259F" }}
         >
@@ -45,7 +45,7 @@ export default function Hero() {
         {/* Mobile: Join + Hamburger */}
         <div className="flex md:hidden items-center gap-2">
           <a
-            href="#join"
+            href="#joinviberr"
             className="text-white px-6 py-2 rounded-full font-semibold shadow transition"
             style={{ backgroundColor: "#5F259F" }}
           >
@@ -86,7 +86,7 @@ export default function Hero() {
           Join Viberr - Where real engagement meets real rewards. No bots, no fake likes, just authentic connections that pay.
         </p>
         <a
-          href="#join"
+          href="#joinviberr"
           className="text-white px-8 py-3 rounded-full font-semibold text-lg shadow transition"
           style={{ backgroundColor: "#5F259F" }}
         >
@@ -112,7 +112,7 @@ export default function Hero() {
             <a href="#faqs" className="py-2 px-2 text-white font-medium rounded flex items-center gap-2 text-lg" onClick={() => setMenuOpen(false)}><span role="img" aria-label="emoji">💖</span>FAQs</a>
             <a href="#contact" className="py-2 px-2 text-white font-medium rounded flex items-center gap-2 text-lg" onClick={() => setMenuOpen(false)}>Contact</a>
             <a
-              href="#join"
+              href="#joinviberr"
               className="mt-6 bg-white px-8 py-3 rounded-full font-bold shadow hover:bg-gray-100 transition text-lg"
               style={{ color: "#5F259F" }}
               onClick={() => setMenuOpen(false)}

@@ -21,7 +21,7 @@ export default function AboutSection() {
           We&apos;re not trying to be the next big thing — we&apos;re building the right thing. Viberr reimagines what a social platform should be: entertaining, inclusive, and real. No filters, no fakes, just a better way to connect and express.
         </p>
         <a
-          href="#join"
+          href="#joinviberr"
           className="bg-[#7c3aed] text-white px-8 py-3 rounded-full font-semibold text-lg shadow hover:bg-[#5b21b6] transition inline-block text-center w-fit"
         >
           Join Now
