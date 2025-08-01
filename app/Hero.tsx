@@ -28,7 +28,7 @@ export default function Hero() {
           </span>
         </div>
         {/* Desktop Nav */}
-        <ul className="hidden md:flex items-center gap-8 text-black font-medium text-sm">
+        <ul className="hidden md:flex items-center gap-8 text-black font-semibold text-sm">
           <li><a href="#about" className="hover:text-[#7c3aed]">About</a></li>
           <li><a href="#features" className="hover:text-[#7c3aed]">Features</a></li>
           <li><a href="#faqs" className="hover:text-[#7c3aed]">FAQs</a></li>

@@ -57,7 +57,7 @@ export default function StatsSection() {
           style={leftHeight ? { height: leftHeight, width: leftHeight } : { height: 'auto' }}
         >
           <img
-            src="/metrics.png"
+            src="/activity.jpg"
             alt="Team meeting"
             className="w-full h-full object-cover"
             style={{ minHeight: 160, minWidth: 160 }}
